@@ -1,0 +1,55 @@
+Named Exclusion License 1.0 (NEL-1.0)
+(based on the MIT License, but NOT the MIT License and NOT open source;
+this is a source-available license)
+
+Copyright (c) [YEAR] [YOUR NAME]
+
+1. PERMISSION
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), except
+an Excluded Company, to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish,
+distribute, sublicense, and/or sell copies of the Software, subject to the
+conditions below.
+
+2. EXCLUDED COMPANIES
+
+"Excluded Company" means only:
+
+  (a) the companies on this list:
+        - Anthropic, PBC
+  (b) any company that directly or indirectly owns more than 50% of a listed
+      company, is more than 50% owned by one, or has the same majority owner
+      as one; and
+  (c) a person while doing paid work for a company in (a) or (b), for that
+      work only.
+
+An Excluded Company receives no rights under this license, including no right
+to use the Software to train or evaluate AI models. The copyright holder also
+reserves the Software from text and data mining by Excluded Companies,
+including under Article 4(3) of Directive (EU) 2019/790.
+
+3. USING AI TOOLS IS ALLOWED
+
+Anyone who is not an Excluded Company may use any tool or service with the
+Software, including AI assistants made by an Excluded Company. Doing so does
+not breach this license, even if the tool's provider processes the Software
+to deliver the service. It does not give that provider any rights beyond
+delivering the service to that user.
+
+4. CONDITIONS
+
+The copyright notice and this license must be included in all copies or
+substantial portions of the Software. Publishing the Software where anyone
+can access it does not breach this license.
+
+5. NO WARRANTY
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
