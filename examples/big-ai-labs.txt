@@ -20,8 +20,20 @@ conditions below.
   (a) the companies on this list:
         - Anthropic, PBC
         - OpenAI Group PBC
-        - Alphabet Inc.
+        - Alphabet Inc. (Google)
         - Meta Platforms, Inc.
+        - SpaceX Super Intelligence LLC (formerly xAI)
+        - Mistral AI SAS
+        - Beijing Moonshot Technology Co., Ltd. (Kimi)
+        - Moonshot AI PTE. LTD. (Kimi)
+        - Hangzhou DeepSeek Artificial Intelligence Co., Ltd.
+        - Alibaba Group Holding Limited (Qwen)
+        - Z.AI Co., Ltd. (formerly Zhipu, GLM)
+        - MiniMax Group Inc.
+        - Tencent Holdings Limited (Hunyuan)
+        - ByteDance Ltd. (Doubao, Seed)
+        - Baidu, Inc. (ERNIE)
+        - Shanghai StepFun Intelligent Technology Co., Ltd.
   (b) any company that directly or indirectly owns more than 50% of a listed
       company, is more than 50% owned by one, or has the same majority owner
       as one; and
