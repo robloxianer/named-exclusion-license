@@ -25,6 +25,9 @@ conditions below.
   (c) a person while doing paid work for a company in (a) or (b), for that
       work only.
 
+A company stays excluded if it changes its name or legal form. Its legal
+successors, and any company that takes over its AI business, are excluded too.
+
 An Excluded Company receives no rights under this license, including no right
 to use the Software to train or evaluate AI models. The copyright holder also
 reserves the Software from text and data mining by Excluded Companies,

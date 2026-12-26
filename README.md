@@ -7,7 +7,7 @@ Inspired by [MIT + NO CLAUDE](https://github.com/the-shop/mitnc), but shorter, a
 ## What it does
 
 - Everyone else can use, change, share and sell your code.
-- Listed companies get no rights, including for AI training. Their majority owners, subsidiaries and sister companies are covered too.
+- Listed companies get no rights, including for AI training. Their majority owners, subsidiaries and sister companies are covered too, and so are renamed companies and legal successors.
 - Using AI tools on the code is allowed, even tools made by a listed company.
 
 ## How to use it
